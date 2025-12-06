@@ -1,4 +1,4 @@
-# Wireshark Network Traffic Analysis Project
+# Wireshark Network Traffic Analysis 
 
 This project demonstrates practical network packet analysis using Wireshark on Parrot OS (running inside VMware Workstation).  
 The objective is to capture and analyze fundamental network protocols including ARP, DNS, TCP 3-Way Handshake, and HTTP in order to understand how network communication works at the packet level.
