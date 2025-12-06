@@ -152,7 +152,7 @@ Wireshark-Network-Traffic-Analysis/
 ## 6. Conclusion
 
 This project provided hands-on understanding of core networking protocols and how communication takes place between client and server systems.  
-It strengthened practical skills in packet capture, protocol analysis, and documentation — essential skills for cybersecurity and SOC Analyst roles.
+It strengthened practical skills in packet capture, protocol analysis, and documentation.
 
 ---
 
